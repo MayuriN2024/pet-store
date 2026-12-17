@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: pet-store
-          image: mayuri2025/petstore:v1
+          image: mayuri2025/petstore:e10ee4566444fd80d45356ac3b7cc0c385d62b87
           imagePullPolicy: Always
           ports:
             - name: http
